@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|c:\\users\\zemfira\\onedrive\\masa\u00FCst\u00FC\\4may2026_mvc_task2\\4may2026_mvc_task2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|solutionrelative:4may2026_mvc_task2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|c:\\users\\zemfira\\onedrive\\masa\u00FCst\u00FC\\4may2026_mvc_task2\\4may2026_mvc_task2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|solutionrelative:4may2026_mvc_task2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|c:\\users\\zemfira\\onedrive\\masa\u00FCst\u00FC\\4may2026_mvc_task2\\4may2026_mvc_task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|solutionrelative:4may2026_mvc_task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|c:\\users\\zemfira\\onedrive\\masa\u00FCst\u00FC\\4may2026_mvc_task2\\4may2026_mvc_task2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|solutionrelative:4may2026_mvc_task2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|c:\\users\\zemfira\\onedrive\\masa\u00FCst\u00FC\\4may2026_mvc_task2\\4may2026_mvc_task2\\4may2026_mvc_task2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1E764E23-F679-4172-A793-400777B4F43D}|4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj|solutionrelative:4may2026_mvc_task2\\4may2026_mvc_task2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "4may2026_MVC_Task2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "4may2026_MVC_Task2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T13:37:28.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "4may2026_MVC_Task2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "4may2026_MVC_Task2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-04T13:24:07.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "4may2026_MVC_Task2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "4may2026_MVC_Task2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:23:54.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "4may2026_MVC_Task2",
+              "DocumentMoniker": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj",
+              "RelativeDocumentMoniker": "4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj",
+              "ToolTip": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj",
+              "RelativeToolTip": "4may2026_MVC_Task2\\4may2026_MVC_Task2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T13:22:50.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\Program.cs",
+              "RelativeDocumentMoniker": "4may2026_MVC_Task2\\Program.cs",
+              "ToolTip": "C:\\Users\\ZEMFIRA\\OneDrive\\Masa\u00FCst\u00FC\\4may2026_MVC_Task2\\4may2026_MVC_Task2\\Program.cs",
+              "RelativeToolTip": "4may2026_MVC_Task2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:22:32.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
